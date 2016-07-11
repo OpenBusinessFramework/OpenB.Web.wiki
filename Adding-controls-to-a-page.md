@@ -1,0 +1,1 @@
+The open business web framework supports an number of built-in controls. It is also possible to add custom controls.
