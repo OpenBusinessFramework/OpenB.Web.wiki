@@ -10,8 +10,8 @@ Controls for singular properties are rendered based on the property type, defaul
 | String        | Textbox                         | Label                         |
 | Integer       | Textbox                         | Label                         |
 | Double        | Textbox                         | Label                         | 
-| Date          | Calendar                        | Label                         |
-| Time          | Timebox                         | Label                         |
+| DateTime      | Calendar                        | Label                         |
+| Timespan      | Timebox                         | Label                         |
 
 It is possible to override the defaults. 
 
