@@ -17,4 +17,4 @@ It is possible to override the defaults.
 
 ## Collections and lists ##
 ## Hierarchically constructed properties ##
-For properties which are meant to be hierarchical the IHyrachical interface should be implemented or the IsHyrachical attribute should be applied to the property.
+For properties which are meant to be hierarchical the IHyrachical interface should be implemented or the IsHyrachical attribute should be applied to the property. 
