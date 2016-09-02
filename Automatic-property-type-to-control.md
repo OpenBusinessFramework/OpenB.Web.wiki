@@ -3,11 +3,13 @@ When using data-binding for controls it is possible to automatically select the 
 ## Singular properties ##
 | Property Type | Resulting Control (Create Mode) | Resulting Control (Read Mode) |
 | ------------- | ------------------------------- | ----------------------------- |
-| Boolean       | Checkbox                        | checkmark                     |
+| Boolean       | Checkbox                        | Checkmark                     |
 | String        | Textbox                         | Label                         |
 | Integer       | Textbox                         | Label                         |
 | Double        | Textbox                         | Label                         | 
-| ------------- | ------------------------------- | ----------------------------- |
+| Date          | Calendar                        | Label                         |
+| Time          | Timebox                         | Label                         |
+
 
 ## Collections and lists ##
 ## Hierarchically constructed properties ##
