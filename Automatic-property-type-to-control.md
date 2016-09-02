@@ -3,7 +3,7 @@ When using data-binding for controls it is possible to automatically select the 
 ## Singular properties ##
 | Property Type | Resulting Control | Remarks |
 | ------------- |-------------------| --------|
-| col 3 is      | right-aligned | $1600 |
+| Boolean       | Checkbox | $1600 |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 
