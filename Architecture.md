@@ -1,0 +1,1 @@
+![](https://github.com/OpenBusinessFramework/OpenB.Web/blob/master/OpenB%20UI%20Dataflow%20Architecture.png)
